@@ -1,0 +1,19 @@
+{
+  "badge": "Infrastructure // AI Layer",
+  "title": "Powered by AI & Operational Intelligence",
+  "content": "Our automation infrastructure combines machine learning, workflow intelligence, and predictive analytics to create smarter finance operations.",
+  "capabilities": [
+    "Intelligent Transaction Validation",
+    "Anomaly Detection",
+    "Predictive Workflow Routing",
+    "Real-Time Decision Engines",
+    "Smart Financial Insights",
+    "AI-Powered Process Optimization"
+  ],
+  "boxes": [
+    { "icon": "Shield", "label": "Secure" },
+    { "icon": "Zap", "label": "Fast" },
+    { "icon": "Brain", "label": "Smart" },
+    { "icon": "Lock", "label": "Compliant" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "badge": "Resources // Insights",
+  "headline": "Insights, Innovation & Financial Intelligence",
+  "subheading": "Explore expert insights on finance operations, automation, AI-driven workflows, compliance, and business transformation.",
+  "description": "Stay informed with the latest trends, strategies, and technologies shaping the future of finance and accounting operations.",
+  "searchPlaceholder": "Search articles, insights, or topics...",
+  "ctas": [
+    { "label": "Explore Articles", "primary": true },
+    { "label": "Subscribe for Updates", "primary": false }
+  ]
+}

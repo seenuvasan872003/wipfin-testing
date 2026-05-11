@@ -1,0 +1,36 @@
+{
+  "badge": "Competitive Edge // Why WIPFIN",
+  "title": "Why Enterprises Trust WIPFIN",
+  "highlights": [
+    {
+      "icon": "Cpu",
+      "title": "AI-Driven Automation",
+      "desc": "Reduce manual workloads with intelligent process automation."
+    },
+    {
+      "icon": "Globe",
+      "title": "Global Delivery Centers",
+      "desc": "24/7 operational support across multiple time zones."
+    },
+    {
+      "icon": "Layers",
+      "title": "Platform Flexibility",
+      "desc": "Works seamlessly with your existing ERP and finance systems."
+    },
+    {
+      "icon": "Users",
+      "title": "Experienced Professionals",
+      "desc": "Finance experts with deep operational expertise."
+    },
+    {
+      "icon": "TrendingUp",
+      "title": "Scalable Solutions",
+      "desc": "Flexible services designed for growing businesses and enterprises."
+    },
+    {
+      "icon": "ShieldCheck",
+      "title": "Enterprise Security",
+      "desc": "Built with compliance, security, and operational integrity in mind."
+    }
+  ]
+}

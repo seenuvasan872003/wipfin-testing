@@ -1,0 +1,57 @@
+[
+  {
+    "id": "procure-to-pay",
+    "title": "Procure-to-Pay (P2P)",
+    "description": "Streamline procurement, purchase orders, and vendor invoice management with automation and accuracy.",
+    "icon": "ShoppingCart",
+    "color": "from-blue-500 to-cyan-400",
+    "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80",
+    "longDescription": [],
+    "keyBenefits": [],
+    "nextGenWhy": ""
+  },
+  {
+    "id": "order-to-cash",
+    "title": "Order-to-Cash (O2C)",
+    "description": "Accelerate revenue cycles—from order capture to billing and collections—with real-time insights.",
+    "icon": "Banknote",
+    "color": "from-emerald-500 to-teal-400",
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+    "longDescription": [],
+    "keyBenefits": [],
+    "nextGenWhy": ""
+  },
+  {
+    "id": "record-to-report",
+    "title": "Record-to-Report (R2R)",
+    "description": "Ensure accurate financial reporting, reconciliations, and compliance with end-to-end visibility.",
+    "icon": "LineChart",
+    "color": "from-purple-500 to-indigo-400",
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+    "longDescription": [],
+    "keyBenefits": [],
+    "nextGenWhy": ""
+  },
+  {
+    "id": "fpa",
+    "title": "Financial Planning & Analysis (FP&A)",
+    "description": "Make smarter decisions with predictive analytics and financial forecasting.",
+    "icon": "TrendingUp",
+    "color": "from-pink-500 to-rose-400",
+    "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=800&q=80",
+    "longDescription": [],
+    "keyBenefits": [],
+    "nextGenWhy": ""
+  },
+  {
+    "id": "compliance-risk",
+    "title": "Compliance & Risk Management",
+    "description": "Stay compliant with global standards and reduce financial risk with strong internal controls.",
+    "icon": "ShieldCheck",
+    "color": "from-slate-600 to-gray-400",
+    "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80",
+    "longDescription": [],
+    "keyBenefits": [],
+    "nextGenWhy": ""
+  }
+]

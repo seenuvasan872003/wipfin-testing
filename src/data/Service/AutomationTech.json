@@ -1,0 +1,18 @@
+{
+  "badge": "Innovation Core // Advanced Tech",
+  "title": "Powered by Intelligent Automation",
+  "subheading": "Our AI-enabled operational framework transforms traditional finance workflows into intelligent, scalable systems.",
+  "features": [
+    "Improve operational speed",
+    "Reduce errors",
+    "Increase financial visibility",
+    "Enhance reporting accuracy",
+    "Scale efficiently"
+  ],
+  "boxes": [
+    { "icon": "Zap", "label": "Real-time" },
+    { "icon": "Gauge", "label": "High-Speed" },
+    { "icon": "Search", "label": "Predictive" },
+    { "icon": "Database", "label": "Scalable" }
+  ]
+}

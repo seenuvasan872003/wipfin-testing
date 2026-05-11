@@ -1,0 +1,11 @@
+{
+  "badge": "Performance // Outcomes",
+  "title": "Automation That Delivers Results",
+  "items": [
+    { "label": "Operational Accuracy", "value": "99.9%" },
+    { "label": "Reduction in Manual Tasks", "value": "70%" },
+    { "label": "Month-End Closest", "value": "Faster" },
+    { "label": "Transactions Processed", "value": "Millions" },
+    { "label": "Global Clients Supported", "value": "500+" }
+  ]
+}

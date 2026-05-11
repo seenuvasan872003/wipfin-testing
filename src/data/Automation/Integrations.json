@@ -1,0 +1,10 @@
+{
+  "badge": "Connectivity // Ecosystem",
+  "title": "Connected to Your Existing Ecosystem",
+  "content": "WIPFIN integrates seamlessly with 100+ financial and operational platforms.",
+  "platforms": [
+    "NetSuite", "SAP", "Oracle", "QuickBooks", "Salesforce",
+    "HubSpot", "Gusto", "Rippling", "Brex", "Ramp"
+  ],
+  "note": "No additional infrastructure or costly migrations required."
+}

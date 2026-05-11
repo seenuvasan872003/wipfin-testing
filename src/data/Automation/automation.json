@@ -1,0 +1,40 @@
+{
+  "hero": {
+    "version": "Sovereign Engine v4.0",
+    "title": "Hyper- Automation.",
+    "description": "Replacing brittle manual workflows with autonomous logic. High-frequency execution for the modern global enterprise treasury.",
+    "stats": [
+      { "label": "Throughput", "value": "24.8k/s" },
+      { "label": "Logic Sync", "value": "0.2ms" },
+      { "label": "Active Nodes", "value": "128" },
+      { "label": "Uptime", "value": "99.99%" }
+    ],
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1920&q=80"
+  },
+  "mechanism": {
+    "subtitle": "The Mechanism",
+    "title": "A multi-layered logic stack.",
+    "layers": [
+      { "title": "Distributed Input Layer", "desc": "Global data ingestion from multi-bank APIs and ERP clusters." },
+      { "title": "Autonomous Validation Logic", "desc": "Sovereign validation of every transaction against enterprise rules." },
+      { "title": "Immutable Ledger Execution", "desc": "Transaction commitment to an encrypted, append-only financial history." },
+      { "title": "Predictive Analytics Loop", "desc": "Continuous mapping of future liquidity states based on current flows." }
+    ]
+  },
+  "clusters": {
+    "title": "Zero-Latency Financial Clusters",
+    "description": "Our automation handles fragmented workflows in parallel clusters, ensuring that high-volume reconciliation never impacts system performance.",
+    "features": [
+      "Self-Healing Reconciliation",
+      "Algorithmic Fraud Logic",
+      "Cross-Platform State Sync",
+      "Immutable Persistence"
+    ],
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80"
+  },
+  "capabilities": [
+    { "title": "Precision Mapping", "desc": "Every micro-transaction is mapped with 99.9% semantic accuracy." },
+    { "title": "Sovereign Mesh", "desc": "Decentralized execution paths ensure zero single points of failure." },
+    { "title": "Velocity Control", "desc": "Manage high-frequency throughput without administrative overhead." }
+  ]
+}

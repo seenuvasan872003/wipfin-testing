@@ -1,0 +1,26 @@
+{
+  "autonomousLedger": {
+    "title": "Autonomous Ledger",
+    "description": "Auto-categorize 98% of your transactions globally with neural networks that mirror senior controllers.",
+    "icon": "Workflow",
+    "color": "blue"
+  },
+  "anomalyIntercept": {
+    "title": "Anomaly Intercept",
+    "description": "Flag duplicate invoices and out-of-policy expenses instantly before any capital leaves your accounts.",
+    "icon": "ShieldAlert",
+    "color": "cyan"
+  },
+  "predictiveFlux": {
+    "title": "Predictive Flux",
+    "description": "Project your cash position 12 months ahead with algorithmically weighted market and internal variables.",
+    "icon": "Activity",
+    "color": "indigo"
+  },
+  "secureVault": {
+    "title": "Secure Vault",
+    "description": "SOC 2 Type II compliant encryption with zero standing privileges and role-based cryptographic access.",
+    "icon": "Lock",
+    "color": "purple"
+  }
+}

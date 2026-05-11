@@ -1,0 +1,27 @@
+{
+  "badge": "Execution Protocol // The Path to Scale",
+  "title": "Our Service Delivery Approach",
+  "description": "A high-precision operational roadmap designed to transition your enterprise from legacy friction to autonomous flow.",
+  "steps": [
+    {
+      "icon": "Search",
+      "title": "Assess",
+      "desc": "We evaluate your current finance operations and identify inefficiencies."
+    },
+    {
+      "icon": "Compass",
+      "title": "Strategize",
+      "desc": "We create customized operational workflows aligned with your business goals."
+    },
+    {
+      "icon": "Cpu",
+      "title": "Implement",
+      "desc": "Our experts deploy automation and optimized finance processes."
+    },
+    {
+      "icon": "Gauge",
+      "title": "Optimize",
+      "desc": "Continuous monitoring and performance improvements ensure long-term success."
+    }
+  ]
+}

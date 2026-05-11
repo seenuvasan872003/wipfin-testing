@@ -1,0 +1,20 @@
+{
+  "integrations": [
+    { "name": "SAP", "logo": "https://www.vectorlogo.zone/logos/sap/sap-ar21.svg" },
+    { "name": "Oracle", "logo": "https://www.vectorlogo.zone/logos/oracle/oracle-ar21.svg" },
+    { "name": "NetSuite", "logo": "https://1000logos.net/wp-content/uploads/2022/03/NetSuite-Logo.png" },
+    { "name": "Salesforce", "logo": "https://www.vectorlogo.zone/logos/salesforce/salesforce-ar21.svg" },
+    { "name": "HubSpot", "logo": "https://www.vectorlogo.zone/logos/hubspot/hubspot-ar21.svg" },
+    { "name": "Gusto", "logo": "https://www.vectorlogo.zone/logos/gusto/gusto-ar21.svg" },
+    { "name": "Rippling", "logo": "https://www.pngall.com/wp-content/uploads/17/Rippling-Logo-Creative-Concept-PNG.png" },
+    { "name": "Brex", "logo": "https://www.vectorlogo.zone/logos/brex/brex-ar21.svg" },
+    { "name": "Ramp", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Ramp_Business_Corporation_Logo.svg/3840px-Ramp_Business_Corporation_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" },
+    { "name": "Microsoft Dynamics", "logo": "https://www.vectorlogo.zone/logos/microsoft/microsoft-ar21.svg" },
+    { "name": "QuickBooks", "logo": "https://1000logos.net/wp-content/uploads/2023/05/QuickBooks-Emblem.png" },
+    { "name": "Xero", "logo": "https://www.vectorlogo.zone/logos/xero/xero-ar21.svg" },
+    { "name": "Stripe", "logo": "https://www.vectorlogo.zone/logos/stripe/stripe-ar21.svg" },
+    { "name": "Plaid", "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Plaid-logo.png" },
+    { "name": "Sage", "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Sage_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" },
+    { "name": "Workday", "logo": "https://www.vectorlogo.zone/logos/workday/workday-ar21.svg" }
+  ]
+}

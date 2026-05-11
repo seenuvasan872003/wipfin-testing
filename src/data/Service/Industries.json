@@ -1,0 +1,14 @@
+{
+  "badge": "Global Reach // Vertical Expertise",
+  "title": "Solutions for Every Industry",
+  "items": [
+    { "icon": "Laptop", "name": "SaaS & Technology" },
+    { "icon": "HeartPulse", "name": "Healthcare" },
+    { "icon": "ShoppingBag", "name": "Retail & E-Commerce" },
+    { "icon": "Factory", "name": "Manufacturing" },
+    { "icon": "Truck", "name": "Logistics & Supply Chain" },
+    { "icon": "Building2", "name": "Financial Services" },
+    { "icon": "Briefcase", "name": "Professional Services" },
+    { "icon": "Rocket", "name": "Startups & Enterprises" }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "badge": "Lifecycle // Methodology",
+  "title": "How Automation Works",
+  "steps": [
+    {
+      "title": "Step 1 – Connect",
+      "desc": "Integrate with your existing financial systems and data sources."
+    },
+    {
+      "title": "Step 2 – Configure",
+      "desc": "Customize automation workflows based on operational requirements."
+    },
+    {
+      "title": "Step 3 – Execute",
+      "desc": "AI-powered workflows begin processing finance operations autonomously."
+    },
+    {
+      "title": "Step 4 – Monitor",
+      "desc": "Track performance, approvals, analytics, and operational health in real time."
+    }
+  ]
+}

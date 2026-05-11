@@ -1,0 +1,66 @@
+{
+  "whatWeDo": {
+    "title": "Transforming Finance with Intelligence",
+    "description": "WIPFIN is a global finance and accounting business process services provider delivering measurable outcomes through automation and expertise.\n\nWith delivery centers in the US, India, and the Philippines, we provide round-the-clock financial operations support that is secure, scalable, and compliant.\n\nOur AI-enabled platform integrates seamlessly with your existing systems—eliminating silos and enabling real-time decision-making without additional capital investment.",
+    "pillars": [
+      {
+        "title": "Global Delivery Model",
+        "description": "Round-the-clock financial operations support from the US, India, and the Philippines."
+      },
+      {
+        "title": "AI-Driven Financial Automation",
+        "description": "Eliminating silos and enabling real-time decision-making."
+      },
+      {
+        "title": "No Additional Infrastructure Required",
+        "description": "Integrates seamlessly with your existing systems without additional capital investment."
+      },
+      {
+        "title": "End-to-End Process Optimization",
+        "description": "Measurable outcomes through automation and expertise."
+      }
+    ]
+  },
+  "results": [
+    {
+      "metric": "99.9%",
+      "label": "Accuracy Rate",
+      "detail": "Our processes are virtually error-free, ensuring reliable financial data."
+    },
+    {
+      "metric": "0.2ms",
+      "label": "Processing Speed",
+      "detail": "High-frequency logic synchronization."
+    },
+    {
+      "metric": "500+",
+      "label": "Clients Worldwide",
+      "detail": "Trusted by global enterprises."
+    },
+    {
+      "metric": "10+",
+      "label": "Years Industry Expertise",
+      "detail": "Extensive experience in finance and accounting services."
+    }
+  ],
+  "blog": [
+    {
+      "title": "The Death of the ERP",
+      "category": "Architecture",
+      "date": "May 12, 2026",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "title": "SSAE 18 and AI",
+      "category": "Compliance",
+      "date": "Apr 28, 2026",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "title": "Predictive Flux Models",
+      "category": "Forecasting",
+      "date": "Mar 15, 2026",
+      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc51?auto=format&fit=crop&q=80&w=800"
+    }
+  ]
+}

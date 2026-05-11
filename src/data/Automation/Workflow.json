@@ -1,0 +1,27 @@
+{
+  "badge": "Engine Architecture // Seamless Flow",
+  "title": "The Autonomous Finance Engine",
+  "description": "Our intelligent processing layer that powers high-frequency finance operations with absolute precision.",
+  "steps": [
+    {
+      "icon": "Database",
+      "title": "Ingest",
+      "desc": "Seamlessly connect and synchronize financial data from ERP systems, CRMs, payroll platforms, banks, and transaction systems."
+    },
+    {
+      "icon": "Search",
+      "title": "Analyze",
+      "desc": "AI models evaluate workflows, identify anomalies, validate transactions, and optimize operational performance."
+    },
+    {
+      "icon": "Cpu",
+      "title": "Automate",
+      "desc": "Manual processes are transformed into intelligent workflows with automated approvals, reconciliations, and reporting."
+    },
+    {
+      "icon": "Zap",
+      "title": "Optimize",
+      "desc": "Continuous monitoring and performance analytics improve efficiency and operational accuracy over time."
+    }
+  ]
+}

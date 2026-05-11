@@ -1,0 +1,40 @@
+{
+  "mission": {
+    "subtitle": "Our Mission // Wipfin",
+    "title": "The Architecture of Trust.",
+    "description": "We started by fixing a single process. Now, we're building the world's most resilient autonomous financial operating system."
+  },
+  "vision": {
+    "title": "Sovereign Thinking. Local Precision.",
+    "paragraphs": [
+      "Wipfin was born from a realization: modern finance hasn't evolved as fast as the data driving it. Companies are still patching legacy ERPs with brittle scripts.",
+      "Our founders—engineers from the intersection of fintech and deep AI—decided to start from scratch. We built a logic engine that doesn't just manage data, it executes it with sovereign intelligence."
+    ],
+    "stats": [
+      { "label": "Active Markets", "value": "40+" },
+      { "label": "Volume Processed", "value": "12B+" }
+    ],
+    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=100"
+  },
+  "values": {
+    "subtitle": "The Philosophy",
+    "title": "Built for the long-term.",
+    "items": [
+      { "title": "Radical Transparency", "desc": "Every logic cycle is logged and immutable. Absolute auditability is our baseline." },
+      { "title": "Velocity First", "desc": "We replace batch cycles with real-time execution. Delay is the enemy of growth." },
+      { "title": "Deep Integration", "desc": "We don't sit on top of your stack—we integrate natively with your core infrastructure." },
+      { "title": "Sovereign Ethos", "desc": "We empower your team to own their financial logic, not rent it from vendors." }
+    ]
+  },
+  "timeline": {
+    "title": "The Evolution.",
+    "description": "Tracking our trajectory from a sandbox prototype to a global financial logic layer.",
+    "items": [
+      { "year": "2021", "event": "Project Wipfin initiated as a stealth reconciliation layer." },
+      { "year": "2022", "event": "Series A funding. Infrastructure expanded to support multi-bank API clusters." },
+      { "year": "2023", "event": "Launch of the Sovereign Engine. First Fortune 500 integration completed." },
+      { "year": "2024", "event": "Global expansion. 4 regional hubs opened across EMEA and APAC." },
+      { "year": "2026", "event": "V4.0 Release: Transition to fully autonomous financial logic meshes." }
+    ]
+  }
+}

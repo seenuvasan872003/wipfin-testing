@@ -1,0 +1,13 @@
+{
+  "links": [
+    { "name": "Home", "href": "/" },
+    { "name": "About Us", "href": "/about-us" },
+    { "name": "Services", "href": "/services" },
+    { "name": "Automation", "href": "/automation" },
+    { "name": "Blog", "href": "/blog" }
+  ],
+  "cta": {
+    "name": "Get Started",
+    "href": "/contact"
+  }
+}

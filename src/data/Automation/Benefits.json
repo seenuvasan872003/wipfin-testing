@@ -1,0 +1,14 @@
+{
+  "badge": "Value Proposition // Impact",
+  "title": "Why Automation Matters",
+  "highlights": [
+    { "icon": "Clock", "title": "Reduce manual processing time" },
+    { "icon": "Target", "title": "Improve operational accuracy" },
+    { "icon": "Zap", "title": "Accelerate finance workflows" },
+    { "icon": "ShieldCheck", "title": "Enhance compliance readiness" },
+    { "icon": "TrendingDown", "title": "Minimize operational costs" },
+    { "icon": "Eye", "title": "Increase financial visibility" },
+    { "icon": "Maximize", "title": "Scale operations efficiently" },
+    { "icon": "BarChart", "title": "Enable real-time reporting" }
+  ]
+}

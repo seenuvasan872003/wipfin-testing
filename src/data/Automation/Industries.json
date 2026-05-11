@@ -1,0 +1,14 @@
+{
+  "badge": "Market Reach // Verticals",
+  "title": "Automation Across Industries",
+  "items": [
+    { "icon": "Laptop", "name": "SaaS & Technology" },
+    { "icon": "ShoppingBag", "name": "E-Commerce" },
+    { "icon": "HeartPulse", "name": "Healthcare" },
+    { "icon": "Truck", "name": "Logistics" },
+    { "icon": "Building2", "name": "Retail" },
+    { "icon": "Factory", "name": "Manufacturing" },
+    { "icon": "Briefcase", "name": "Financial Services" },
+    { "icon": "Rocket", "name": "Professional Services" }
+  ]
+}

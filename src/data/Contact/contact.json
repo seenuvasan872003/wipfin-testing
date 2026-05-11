@@ -1,0 +1,81 @@
+{
+  "hero": {
+    "title": "Establish Contact with Financial Transformation Experts",
+    "description": "Connect with WIPFIN to discover how AI-powered finance and accounting solutions can streamline operations, improve compliance, and accelerate business growth.",
+    "ctas": [
+      "👉 Schedule a Consultation",
+      "👉 Talk to Our Experts"
+    ]
+  },
+  "contactInfo": {
+    "title": "Let’s Build Smarter Financial Operations",
+    "description": "Our team of finance and accounting specialists is ready to help you optimize workflows, reduce operational inefficiencies, and unlock real-time financial intelligence.",
+    "cards": [
+      {
+        "label": "Global Offices",
+        "value": "United States | India | Philippines",
+        "icon": "Globe"
+      },
+      {
+        "label": "Email Support",
+        "value": "info@wipfin.com",
+        "icon": "Mail"
+      },
+      {
+        "label": "Phone Number",
+        "value": "+1 (800) 000-0000",
+        "icon": "Phone"
+      },
+      {
+        "label": "Business Hours",
+        "value": "Monday – Friday\n9:00 AM – 6:00 PM",
+        "icon": "Clock"
+      }
+    ]
+  },
+  "form": {
+    "title": "Request a Consultation",
+    "description": "Fill out the form below and our team will get back to you within 24 hours.",
+    "privacy": "Your information is secure and will never be shared with third parties."
+  },
+  "whyChoose": {
+    "title": "Why Businesses Choose WIPFIN",
+    "points": [
+      "AI-Powered Financial Automation",
+      "99.9% Operational Accuracy",
+      "Global Delivery Support",
+      "SSAE 18 & ISAE 3402 Certified",
+      "10+ Years Industry Expertise"
+    ]
+  },
+  "globalPresence": {
+    "title": "Our Global Presence",
+    "description": "With delivery centers across multiple regions, WIPFIN ensures seamless support and scalable financial operations for businesses worldwide."
+  },
+  "faqs": [
+    {
+      "question": "How quickly can your team respond?",
+      "answer": "Our team typically responds within 24 business hours."
+    },
+    {
+      "question": "Do you support international businesses?",
+      "answer": "Yes, we provide finance and accounting support globally."
+    },
+    {
+      "question": "Can I request a customized financial solution?",
+      "answer": "Absolutely. Our services are tailored to your business requirements."
+    },
+    {
+      "question": "Is my financial data secure?",
+      "answer": "Yes. We follow enterprise-grade security and compliance standards."
+    }
+  ],
+  "cta": {
+    "heading": "Ready to Modernize Your Financial Operations?",
+    "description": "Partner with WIPFIN to automate workflows, improve reporting accuracy, and scale with confidence.",
+    "buttons": [
+      "👉 Get Started Today",
+      "👉 Book a Free Demo"
+    ]
+  }
+}

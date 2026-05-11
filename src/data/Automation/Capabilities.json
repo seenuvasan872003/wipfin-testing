@@ -1,0 +1,54 @@
+{
+  "badge": "Capabilities // Advanced Scoping",
+  "title": "What We Automate",
+  "items": [
+    {
+      "id": "invoice-processing",
+      "title": "Invoice Processing Automation",
+      "description": "Reduce manual invoice handling with AI-powered extraction, validation, and approvals.",
+      "icon": "FileText",
+      "color": "from-blue-600 to-indigo-500",
+      "features": ["AI Extraction", "Auto-Validation", "Approval Routing"]
+    },
+    {
+      "id": "accounts-payable",
+      "title": "Accounts Payable Automation",
+      "description": "Accelerate vendor payments and streamline approval workflows.",
+      "icon": "CreditCard",
+      "color": "from-blue-600 to-cyan-500",
+      "features": ["Payment Acceleration", "Streamlined Approvals", "Vendor Portal"]
+    },
+    {
+      "id": "accounts-receivable",
+      "title": "Accounts Receivable Automation",
+      "description": "Improve billing accuracy, collections, and revenue visibility.",
+      "icon": "Banknote",
+      "color": "from-indigo-600 to-purple-500",
+      "features": ["Billing Accuracy", "Collection Tracking", "Revenue Visibility"]
+    },
+    {
+      "id": "reconciliation",
+      "title": "Financial Reconciliation Automation",
+      "description": "Automatically reconcile transactions, ledgers, and balance sheets with minimal manual intervention.",
+      "icon": "Layers",
+      "color": "from-blue-700 to-blue-500",
+      "features": ["Auto-Match", "Ledger Sync", "Balance Sheet Recons"]
+    },
+    {
+      "id": "reporting-close",
+      "title": "Reporting & Close Automation",
+      "description": "Speed up month-end close and generate real-time financial reports.",
+      "icon": "PieChart",
+      "color": "from-blue-800 to-blue-600",
+      "features": ["Month-End Speed", "Real-Time Reports", "Audit Logs"]
+    },
+    {
+      "id": "workflow-approval",
+      "title": "Workflow Approval Automation",
+      "description": "Automate multi-level approvals and policy-based routing systems.",
+      "icon": "CheckSquare",
+      "color": "from-indigo-700 to-blue-600",
+      "features": ["Multi-Level Flow", "Policy Routing", "Auto-Escalation"]
+    }
+  ]
+}

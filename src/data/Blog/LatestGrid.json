@@ -1,0 +1,35 @@
+{
+  "title": "Latest Articles",
+  "articles": [
+    {
+      "title": "Automating Accounts Payable for Faster Operations",
+      "description": "Learn how AP automation reduces errors, speeds approvals, and improves vendor management.",
+      "category": "Finance Operations"
+    },
+    {
+      "title": "The Future of AI in Financial Reporting",
+      "description": "Explore how AI-driven analytics are reshaping reporting and forecasting processes.",
+      "category": "AI Automation"
+    },
+    {
+      "title": "How to Improve Month-End Close Efficiency",
+      "description": "Best practices to streamline reconciliation and reporting workflows.",
+      "category": "Accounting Best Practices"
+    },
+    {
+      "title": "Finance Automation Trends Every CFO Should Know",
+      "description": "Key automation strategies modern finance leaders are adopting in 2026.",
+      "category": "Industry Trends"
+    },
+    {
+      "title": "Reducing Operational Costs Through Workflow Optimization",
+      "description": "How intelligent finance systems improve efficiency and scalability.",
+      "category": "Workflow Optimization"
+    },
+    {
+      "title": "Building Audit-Ready Financial Operations",
+      "description": "Learn how compliance-focused workflows improve governance and reduce risk.",
+      "category": "Compliance & Risk"
+    }
+  ]
+}

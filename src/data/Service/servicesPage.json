@@ -1,0 +1,144 @@
+{
+  "hero": {
+    "badge": "Operational Excellence // Wipfin Services",
+    "title": "Intelligent Finance Operations Built for Modern Enterprises",
+    "subheading": "Streamline finance and accounting workflows with AI-enabled automation, global delivery, and enterprise-grade operational support.",
+    "ctaPrimary": "Explore Services",
+    "ctaSecondary": "Schedule a Consultation"
+  },
+  "overview": {
+    "badge": "Capabilities // Strategic Vision",
+    "title": "End-to-End Financial Process Solutions",
+    "content": [
+      "Our services are designed to modernize and optimize every stage of the finance and accounting lifecycle. We combine industry expertise, intelligent automation, and operational excellence to deliver measurable business outcomes.",
+      "Whether you need support for procure-to-pay, order-to-cash, reporting, reconciliations, or compliance, WIPFIN provides flexible and scalable solutions tailored to your organization."
+    ]
+  },
+  "workflow": {
+    "badge": "Execution Protocol // The Path to Scale",
+    "title": "Our Service Delivery Approach",
+    "description": "A high-precision operational roadmap designed to transition your enterprise from legacy friction to autonomous flow.",
+    "steps": [
+      {
+        "icon": "Search",
+        "title": "Assess",
+        "desc": "We evaluate your current finance operations and identify inefficiencies."
+      },
+      {
+        "icon": "Compass",
+        "title": "Strategize",
+        "desc": "We create customized operational workflows aligned with your business goals."
+      },
+      {
+        "icon": "Cpu",
+        "title": "Implement",
+        "desc": "Our experts deploy automation and optimized finance processes."
+      },
+      {
+        "icon": "Gauge",
+        "title": "Optimize",
+        "desc": "Continuous monitoring and performance improvements ensure long-term success."
+      }
+    ]
+  },
+  "whyChoose": {
+    "badge": "Competitive Edge // Why WIPFIN",
+    "title": "Why Enterprises Trust WIPFIN",
+    "highlights": [
+      {
+        "icon": "Cpu",
+        "title": "AI-Driven Automation",
+        "desc": "Reduce manual workloads with intelligent process automation."
+      },
+      {
+        "icon": "Globe",
+        "title": "Global Delivery Centers",
+        "desc": "24/7 operational support across multiple time zones."
+      },
+      {
+        "icon": "Layers",
+        "title": "Platform Flexibility",
+        "desc": "Works seamlessly with your existing ERP and finance systems."
+      },
+      {
+        "icon": "Users",
+        "title": "Experienced Professionals",
+        "desc": "Finance experts with deep operational expertise."
+      },
+      {
+        "icon": "TrendingUp",
+        "title": "Scalable Solutions",
+        "desc": "Flexible services designed for growing businesses and enterprises."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Enterprise Security",
+        "desc": "Built with compliance, security, and operational integrity in mind."
+      }
+    ]
+  },
+  "automationTech": {
+    "badge": "Innovation Core // Advanced Tech",
+    "title": "Powered by Intelligent Automation",
+    "subheading": "Our AI-enabled operational framework transforms traditional finance workflows into intelligent, scalable systems.",
+    "features": [
+      "Improve operational speed",
+      "Reduce errors",
+      "Increase financial visibility",
+      "Enhance reporting accuracy",
+      "Scale efficiently"
+    ],
+    "boxes": [
+      { "icon": "Zap", "label": "Real-time" },
+      { "icon": "Gauge", "label": "High-Speed" },
+      { "icon": "Search", "label": "Predictive" },
+      { "icon": "Database", "label": "Scalable" }
+    ]
+  },
+  "industries": {
+    "badge": "Global Reach // Vertical Expertise",
+    "title": "Solutions for Every Industry",
+    "items": [
+      { "icon": "Laptop", "name": "SaaS & Technology" },
+      { "icon": "HeartPulse", "name": "Healthcare" },
+      { "icon": "ShoppingBag", "name": "Retail & E-Commerce" },
+      { "icon": "Factory", "name": "Manufacturing" },
+      { "icon": "Truck", "name": "Logistics & Supply Chain" },
+      { "icon": "Building2", "name": "Financial Services" },
+      { "icon": "Briefcase", "name": "Professional Services" },
+      { "icon": "Rocket", "name": "Startups & Enterprises" }
+    ]
+  },
+  "integrations": {
+    "badge": "Ecosystem // Seamless Connectivity",
+    "title": "Seamless Integration with 100+ Platforms",
+    "description": "WIPFIN integrates directly with your existing systems without requiring additional infrastructure investments.",
+    "platforms": [
+      "NetSuite", "Salesforce", "HubSpot", "QuickBooks", "SAP",
+      "Oracle", "Rippling", "Brex", "Ramp", "Gusto"
+    ]
+  },
+  "security": {
+    "badge": "Trust Framework // Data Integrity",
+    "title": "Enterprise-Grade Compliance & Security",
+    "description": "Security and operational integrity are at the core of everything we do. We maintain the highest global standards for financial data protection.",
+    "highlights": [
+      "SSAE 18 Certified",
+      "ISAE 3402 Type 2",
+      "Secure Data Handling",
+      "Audit-Ready Workflows",
+      "Internal Control Frameworks"
+    ]
+  },
+  "metrics": {
+    "badge": "Proof of Scale // Performance Metrics",
+    "title": "Delivering Measurable Outcomes",
+    "items": [
+      { "label": "Operational Accuracy", "value": "99.9%" },
+      { "label": "Global Clients", "value": "500+" },
+      { "label": "Industry Experience", "value": "10+ Years" },
+      { "label": "Transactions Processed", "value": "Millions" },
+      { "label": "Active Markets", "value": "40+" }
+    ]
+  }
+}

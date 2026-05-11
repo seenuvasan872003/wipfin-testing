@@ -1,0 +1,128 @@
+[
+  {
+    "id": "capital-markets",
+    "title": "Capital Markets",
+    "description": "Enterprise-grade liquidity and trade execution logic built for the high-frequency demands of modern capital markets.",
+    "icon": "TrendingUp",
+    "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "longDescription": [
+      "In the volatile landscape of capital markets, precision isn't just an advantage—it's the foundation of survival. Wipfin provides the high-frequency logic layer necessary to manage complex trade lifecycles and risk management frameworks autonomously.",
+      "Our systems integrate directly with prime brokerages and proprietary trade desks to ensure that every transaction is validated, cleared, and reported with sub-millisecond accuracy, reducing enterprise-wide exposure to operational slippage."
+    ],
+    "keyBenefits": [
+      "High-Frequency Trade Reconciliation",
+      "Real-Time Risk Exposure Analytics",
+      "Automated Regulatory Reporting (MiFID II/EMIR)",
+      "Multi-Asset Class Support"
+    ],
+    "nextGenWhy": "Legacy capital market infrastructure is brittle. Our architecture uses distributed ledger principles and AI-driven validation to ensure your trading operations are as fast as your strategies."
+  },
+  {
+    "id": "financial-services",
+    "title": "Financial Services",
+    "description": "Transforming traditional banking and fintech operations with a unified autonomous finance architecture.",
+    "icon": "Building2",
+    "image": "https://images.unsplash.com/photo-1501167786227-4cba60f6d58f?auto=format&fit=crop&w=1200&q=80",
+    "longDescription": [
+      "Financial service providers are currently battling between legacy stability and modern agility. Wipfin acts as the bridge, providing an autonomous core that manages back-office complexity while enabling rapid front-office innovation.",
+      "From deposit management to credit assessment logic, our engine automates the heavy lifting of compliance and data reconciliation, allowing your team to focus on client relationships and product growth."
+    ],
+    "keyBenefits": [
+      "Unified Core Banking Operations",
+      "AI-Powered Credit Decisioning",
+      "Instant KYC/AML Validation Flows",
+      "Scalable Cloud-Native Infrastructure"
+    ],
+    "nextGenWhy": "Traditional financial service stacks are siloed. Wipfin breaks these barriers by creating a single, autonomous source of truth for all transactional and administrative data."
+  },
+  {
+    "id": "health-plans",
+    "title": "Health Plans",
+    "description": "Streamlining complex claim processing and provider payment logic for the modern healthcare enterprise.",
+    "icon": "Activity",
+    "image": "https://images.unsplash.com/photo-1504813184591-01592fd03cfd?auto=format&fit=crop&w=1200&q=80",
+    "longDescription": [
+      "Healthcare finance is uniquely complex, requiring the intersection of clinical data and financial logic. Wipfin's Health Plan engine is designed to handle the high volume of claim reconciliations and provider payouts with total precision.",
+      "We replace manual audit cycles with real-time validation logic that checks for claim integrity, preventing overpayments and reducing administrative overhead by up to 60%."
+    ],
+    "keyBenefits": [
+      "Automated Claim Adjudication",
+      "Provider Network Payment Logic",
+      "HIPAA-Compliant Financial Auditing",
+      "Predictive Medical Spend Analytics"
+    ],
+    "nextGenWhy": "Health plan operations are often bogged down by manual verification. Our autonomous engine shifts the focus from processing paper to strategic health outcome management."
+  },
+  {
+    "id": "oil-and-gas",
+    "title": "Oil and Gas",
+    "description": "Managing complex asset lifecycles and energy trade operations with hyper-accurate autonomous finance.",
+    "icon": "Droplet",
+    "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=80",
+    "longDescription": [
+      "The energy sector operates at a massive scale with equally massive financial risks. Wipfin provides the operational infrastructure required to manage global supply chains and complex energy trading desk operations.",
+      "Our systems automate the reconciliation of physical assets and digital contracts, ensuring that your treasury operations are always in sync with your global operations, across every time zone and jurisdiction."
+    ],
+    "keyBenefits": [
+      "Global Supply Chain Reconciliation",
+      "Complex Asset Depreciation Logic",
+      "Enterprise Energy Trade Management",
+      "Multi-Currency Treasury Operations"
+    ],
+    "nextGenWhy": "Oil and Gas finance requires handling massive datasets and high-risk contracts. Wipfin's engine provides the immutable audit trail and validation necessary for sovereign energy operations."
+  },
+  {
+    "id": "investment-banking",
+    "title": "Investment Banking",
+    "description": "Accelerating M&A execution and capital raises through automated due diligence and deal-cycle logic.",
+    "icon": "Briefcase",
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
+    "longDescription": [
+      "In investment banking, speed to close is everything. Wipfin accelerates the M&A deal cycle by providing autonomous data rooms and real-time financial auditing tools during the due diligence phase.",
+      "We provide banks with a high-fidelity window into target company financials, using AI to identify trends and risks that standard spreadsheets miss. This reduces deal-cycle friction and increases execution certainty."
+    ],
+    "keyBenefits": [
+      "Autonomous Due Diligence Modules",
+      "Real-Time Deal Data Aggregation",
+      "Automated Pitch-Book Data Logic",
+      "Post-Merger Financial Integration"
+    ],
+    "nextGenWhy": "Investment banking relies too heavily on manual junior-level data processing. Wipfin automates the low-level logic, elevating the bank's ability to provide senior-level strategic advice."
+  },
+  {
+    "id": "real-estate-developers",
+    "title": "Real Estate Developers",
+    "description": "Consolidating fragmented construction finance and property management into a single autonomous engine.",
+    "icon": "Home",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    "longDescription": [
+      "Real estate development involves managing hundreds of vendors, complex timelines, and fragmented capital structures. Wipfin provides the central nervous system for your project's financial lifecycle.",
+      "From automated contractor payments based on milestone completion to real-time project ROI tracking, our system ensures that your developments stay on budget and your capital remains liquid."
+    ],
+    "keyBenefits": [
+      "Automated Milestone Payments",
+      "Real-Time Project Cost Tracking",
+      "Fragmented Cap-Table Management",
+      "Integrated Property Yield Analytics"
+    ],
+    "nextGenWhy": "Development finance is notoriously manual and prone to delays. Wipfin's autonomous engine removes the administrative bottleneck from the construction site to the boardroom."
+  },
+  {
+    "id": "retail",
+    "title": "Retail",
+    "description": "Optimizing high-volume transactional data and inventory finance for global retail enterprises.",
+    "icon": "ShoppingBag",
+    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80",
+    "longDescription": [
+      "Retailers operate on thin margins where every transaction counts. Wipfin provides the high-throughput engine needed to reconcile millions of daily transactions across e-commerce and physical storefronts.",
+      "We automate the inventory-finance loop, ensuring that your procurement logic is directly tied to real-time sales data, preventing both stockouts and capital tie-ups in slow-moving inventory."
+    ],
+    "keyBenefits": [
+      "Multi-Channel Transaction Sync",
+      "Just-in-Time Procurement Logic",
+      "Automated Chargeback Management",
+      "Global Inventory Value Analytics"
+    ],
+    "nextGenWhy": "Modern retail is no longer just about selling products; it's about managing high-velocity data. Wipfin transforms your finance department into a real-time growth engine."
+  }
+]

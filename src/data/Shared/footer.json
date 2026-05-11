@@ -1,0 +1,27 @@
+{
+  "company": [
+    "Home",
+    "About Us",
+    "Services",
+    "Automation",
+    "Blog",
+    "Careers"
+  ],
+  "services": [
+    "Procure-to-Pay (P2P)",
+    "Order-to-Cash (O2C)",
+    "Record-to-Report (R2R)",
+    "Financial Planning & Analysis (FP&A)",
+    "Compliance & Risk Management"
+  ],
+  "support": [
+    "Contact",
+    "FAQs",
+    "Privacy Policy"
+  ],
+  "contactInfo": {
+    "offices": "US | India | Philippines",
+    "email": "info@wipfin.com",
+    "phone": "+91 9347372927"
+  }
+}

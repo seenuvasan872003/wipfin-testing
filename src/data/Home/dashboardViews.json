@@ -1,0 +1,23 @@
+{
+  "revenue": {
+    "title": "Real-time Revenue",
+    "value": "$1.4M",
+    "trend": "+12.4%",
+    "color": "bg-emerald-500",
+    "iconType": "DollarSign"
+  },
+  "spend": {
+    "title": "Corporate Spend",
+    "value": "$420k",
+    "trend": "-3.1%",
+    "color": "bg-orange-500",
+    "iconType": "CreditCard"
+  },
+  "forecast": {
+    "title": "Runway Forecast",
+    "value": "22 Mos",
+    "trend": "+4.0%",
+    "color": "bg-blue-500",
+    "iconType": "Activity"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "oldWay": [
+    "Closing the books takes 15+ days",
+    "Manual export/import via CSV files",
+    "Reconciliations done through pivot tables",
+    "Hiring expensive headcount just to handle data entry",
+    "Predictive models break when data is stale"
+  ],
+  "WipfinWay": [
+    "Continuous automated close happens in real-time",
+    "Native 2-way sync across all your systems",
+    "Predictive AI matching auto-reconciles 98% of line items",
+    "Scale to $100M+ ARR without adding finance admins",
+    "Always-on, live interactive scenarios and models"
+  ],
+  "stats": {
+    "roi": "420%",
+    "timeSaved": "100+ hrs/mo"
+  }
+}
